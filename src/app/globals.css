@@ -1,0 +1,195 @@
+@import "tailwindcss";
+
+:root {
+  --crimson: #b8122f;
+  --crimson-deep: #6b111b;
+  --crimson-bright: #e11d38;
+  --sun-yellow: #ffc72c;
+  --sun-gold: #f5b400;
+  --cream: #f5efe6;
+  --linen: #e6d9c2;
+  --espresso: #5b2816;
+  --ink: #1b1411;
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+    font-family: var(--font-sans), system-ui, sans-serif;
+  }
+}
+
+.font-poster {
+  font-family: var(--font-anton), Impact, sans-serif;
+  letter-spacing: 0.015em;
+}
+
+.font-wide {
+  font-family: var(--font-archivo), system-ui, sans-serif;
+  font-variation-settings: "wdth" 125;
+  letter-spacing: -0.02em;
+}
+
+.font-script {
+  font-family: var(--font-script), cursive;
+}
+
+/* Marquee continuous ticker */
+@keyframes tickerScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: tickerScroll 34s linear infinite;
+}
+
+.animate-ticker-slow {
+  display: flex;
+  width: max-content;
+  animation: tickerScroll 48s linear infinite;
+}
+
+.animate-mood-strip {
+  display: flex;
+  width: max-content;
+  animation: tickerScroll 42s linear infinite;
+}
+
+.animate-mood-strip:hover,
+.mood-strip-paused {
+  animation-play-state: paused !important;
+}
+
+/* Drop onto table bounce */
+@keyframes dishDrop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1.28) translateY(-28px);
+  }
+  70% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0.95) translateY(3px);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1) translateY(0);
+  }
+}
+
+.animate-dish-drop {
+  animation: dishDrop 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Outlined display stroke for Fire & Steam background marquee */
+.text-outline-crimson {
+  -webkit-text-stroke: 2px rgba(184, 18, 47, 0.38);
+  color: transparent;
+}
+
+.text-outline-warm {
+  -webkit-text-stroke: 2px rgba(234, 88, 12, 0.42);
+  color: transparent;
+}
+
+/* Ticket scalloped edge */
+.ticket-scallop {
+  background-image: radial-gradient(circle at 8px 100%, transparent 5px, #fdfaf5 5.5px);
+  background-size: 16px 10px;
+  background-repeat: repeat-x;
+  background-position: bottom;
+}
+
+/* Dotted leader line for menu book */
+.menu-leader {
+  flex: 1;
+  border-bottom: 1.5px dotted rgba(107, 17, 27, 0.28);
+  margin: 0 8px;
+  transform: translateY(-4px);
+}
+
+/* Custom thin scrollbars inside table list */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(184, 18, 47, 0.25);
+  border-radius: 9999px;
+}
+
+/* Tiny animated animals running section-to-section across the navbar */
+@keyframes navAnimalPatrol {
+  0% {
+    left: 2%;
+    transform: scaleX(1);
+  }
+  47% {
+    left: 84%;
+    transform: scaleX(1);
+  }
+  50% {
+    left: 84%;
+    transform: scaleX(-1);
+  }
+  97% {
+    left: 2%;
+    transform: scaleX(-1);
+  }
+  100% {
+    left: 2%;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes animalBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2.5px);
+  }
+}
+
+@keyframes animalLegA {
+  0%, 100% {
+    transform: rotate(-24deg);
+  }
+  50% {
+    transform: rotate(24deg);
+  }
+}
+
+@keyframes animalLegB {
+  0%, 100% {
+    transform: rotate(24deg);
+  }
+  50% {
+    transform: rotate(-24deg);
+  }
+}
+
+.animate-nav-patrol {
+  animation: navAnimalPatrol 9s linear infinite;
+}
+
+.animate-animal-bounce {
+  animation: animalBounce 0.34s ease-in-out infinite;
+}
+
+.animate-animal-leg-a {
+  transform-box: fill-box;
+  transform-origin: top center;
+  animation: animalLegA 0.34s ease-in-out infinite;
+}
+
+.animate-animal-leg-b {
+  transform-box: fill-box;
+  transform-origin: top center;
+  animation: animalLegB 0.34s ease-in-out infinite;
+}
