@@ -15,10 +15,8 @@ export interface BookingRecord {
   createdAt: string;
 }
 
-import os from 'os';
-
 const DATA_FILE = process.env.VERCEL
-  ? path.join(os.tmpdir(), 'the-wok-bookings.json')
+  ? '/tmp/the-wok-bookings.json'
   : path.join(process.cwd(), 'data', 'bookings.json');
 
 export async function POST(req: NextRequest) {
