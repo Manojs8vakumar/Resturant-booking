@@ -332,7 +332,7 @@ export function HeroRotatingTable({ onAddDishToTable }: HeroRotatingTableProps) 
                   fontFamily="var(--font-archivo), sans-serif"
                 >
                   <textPath href="#tableRingPath" startOffset="0%">
-                    SEA · FIRE &amp; SMOKE · THE WOK · SEA · FIRE &amp; SMOKE ·
+                    SEA · FIRE &amp; SMOKE · EAT · SEA · FIRE &amp; SMOKE ·
                   </textPath>
                 </text>
               </svg>

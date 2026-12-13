@@ -96,27 +96,30 @@ export function Navbar({ onOpen3D, scrollProgress }: NavbarProps) {
         <button
           onClick={() => scrollTo('hero')}
           className="flex items-center gap-1.5 text-left group cursor-pointer"
-          aria-label="The Wok Home"
+          aria-label="EAT Home"
         >
           <div className="relative flex items-center">
-            <svg width="86" height="34" viewBox="0 0 112 44" fill="none" aria-hidden="true">
-              <text x="6" y="13" fill="#FFFFFF" fontFamily="var(--font-archivo), sans-serif" fontSize="10" fontWeight="800" letterSpacing="1.5">
-                THE
+            <svg width="74" height="34" viewBox="0 0 92 44" fill="none" aria-hidden="true">
+              <text
+                x="4"
+                y="34"
+                fill="#FFFFFF"
+                fontFamily="var(--font-anton), sans-serif"
+                fontSize="31"
+                letterSpacing="1.5"
+              >
+                EAT
               </text>
-              <text x="4" y="38" fill="#FFFFFF" fontFamily="var(--font-anton), sans-serif" fontSize="29" letterSpacing="0.5">
-                W
-              </text>
-              {/* Wok bowl + flame O */}
-              <path d="M29 29 C29 36, 46 36, 46 29 Z" fill="#FFFFFF" />
-              <path d="M46 29 L62 12" stroke="#FFFFFF" strokeWidth="3.2" strokeLinecap="round" />
+              {/* Signature flame emblem */}
               <path
-                d="M37.5 11 C34 17, 31 21, 35 27 C36 22, 39 21, 38.5 27 C42 23, 43 17, 37.5 11 Z"
+                d="M66 10 C61 17, 58 22, 62.5 29 C64 24, 67 23, 66.5 29 C71 25, 72 17, 66 10 Z"
                 fill="#FF6B2C"
               />
-              <path d="M37.5 17 C36 20, 35.5 23, 37.5 26 C39 23, 39 20, 37.5 17 Z" fill="#FFC72C" />
-              <text x="53" y="38" fill="#FFFFFF" fontFamily="var(--font-anton), sans-serif" fontSize="29" letterSpacing="0.5">
-                K
-              </text>
+              <path
+                d="M66 17 C64.2 21, 63.8 24.5, 66 28 C67.8 24.5, 67.8 21, 66 17 Z"
+                fill="#FFC72C"
+              />
+              <path d="M58 31 C58 37, 74 37, 74 31 Z" fill="#FFFFFF" />
             </svg>
           </div>
         </button>

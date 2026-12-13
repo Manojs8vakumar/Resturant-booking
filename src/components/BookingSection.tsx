@@ -113,7 +113,7 @@ export function BookingSection({
       if (!res.ok) {
         setErrorMsg(data.error || 'Please check your details.');
       } else {
-        setConfirmedId(data.booking?.id || 'WOK-2026');
+        setConfirmedId(data.booking?.id || 'EAT-2026');
       }
     } catch {
       setErrorMsg('Network error submitting your booking.');
@@ -129,7 +129,7 @@ export function BookingSection({
         <div className="lg:hidden relative h-44 overflow-hidden">
           <img
             src={ROTATING_PHOTOS[photoIdx]}
-            alt="The Wok oceanfront seating"
+            alt="EAT oceanfront seating"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#1f0c09]/90 via-[#1f0c09]/40 to-transparent" />
@@ -376,7 +376,7 @@ export function BookingSection({
         <div className="lg:col-span-5 relative min-h-[380px] bg-[#1a0b0d] flex flex-col justify-between p-6 sm:p-8 overflow-hidden">
           <img
             src={ROTATING_PHOTOS[photoIdx]}
-            alt="The Wok venue"
+            alt="EAT venue"
             className="hidden lg:block absolute inset-0 w-full h-full object-cover transition-opacity duration-700"
           />
           <div className="hidden lg:block absolute inset-0 bg-gradient-to-t from-[#120709]/92 via-[#120709]/50 to-[#120709]/35" />
@@ -397,7 +397,7 @@ export function BookingSection({
             <div className="text-[10px] font-bold tracking-[0.18em] text-[#b8122f] uppercase mb-0.5">
               {confirmedId ? `CONFIRMED REF · ${confirmedId}` : 'LIVE RESERVATION TICKET'}
             </div>
-            <div className="font-poster text-2xl uppercase mb-3">THE WOK · TABLE PASS</div>
+            <div className="font-poster text-2xl uppercase mb-3">EAT · TABLE PASS</div>
 
             <div className="grid grid-cols-2 gap-y-2.5 gap-x-4 text-xs border-y border-dashed border-[#d9cdc2] py-3">
               <div>

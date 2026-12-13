@@ -29,7 +29,7 @@ export function OffersSlider() {
           {/* Left Copy */}
           <div className="md:col-span-6 relative z-10 text-white">
             <div className="mb-4">
-              <div className="text-[11px] font-bold tracking-[0.18em] uppercase">THE WOK</div>
+              <div className="text-[11px] font-bold tracking-[0.18em] uppercase">EAT</div>
               <div className="text-[8px] font-bold tracking-[0.2em] text-[#ffc72c] uppercase">
                 CHINESE KITCHEN
               </div>

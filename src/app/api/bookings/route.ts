@@ -39,7 +39,7 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'Please pick a date, time, and seating zone.' }, { status: 400 });
     }
 
-    const id = `WOK-${Math.floor(1000 + Math.random() * 9000)}`;
+    const id = `EAT-${Math.floor(1000 + Math.random() * 9000)}`;
     const record: BookingRecord = {
       id,
       dateLabel,

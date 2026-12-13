@@ -31,7 +31,7 @@ const caveat = Caveat({
 });
 
 export const metadata: Metadata = {
-  title: 'The Wok — Chinese Kitchen & Cocktail Bar by the Sea',
+  title: 'EAT — Chinese Kitchen & Cocktail Bar by the Sea',
   description:
     'A coastal Chinese kitchen & cocktail bar: rotating signature table, live wok fire, hand-pleated dim sum, 3D menu book, and oceanfront table reservations.',
 };

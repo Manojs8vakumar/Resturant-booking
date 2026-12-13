@@ -52,7 +52,7 @@ export function DiningStrips() {
             <span className="w-6 h-[1px] bg-[#b8122f]/40" />
           </div>
           <h2 className="font-poster text-5xl sm:text-6xl text-[#b8122f] uppercase leading-none mb-3">
-            DINING AT THE WOK
+            DINING AT EAT
           </h2>
           <p className="text-sm text-[#6b5a53]">
             A concise kitchen menu: honest plates built around clean ingredients and careful fire.

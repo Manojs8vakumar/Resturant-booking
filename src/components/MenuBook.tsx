@@ -100,7 +100,7 @@ export function MenuBook() {
                   <div className="w-20 h-20 rounded-full border-2 border-[#ffc72c] flex items-center justify-center mb-4 text-[#ffc72c] font-bold text-3xl shadow-inner">
                     镬气
                   </div>
-                  <div className="font-poster text-6xl text-white tracking-wider">THE WOK</div>
+                  <div className="font-poster text-6xl text-white tracking-wider">EAT</div>
                   <div className="text-xs text-[#ffc72c] tracking-[0.22em] uppercase mt-2">
                     SEASONAL MENU · VOL. IV
                   </div>
